@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-scale="100">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DayLabs Software | 7-Role Operational Handoff Simulator (Daynin)</title>
+  <meta name="description" content="Interactive 7-role operational handoff simulator from DayLabs Software, the personal lab of Daynin, across telecom and cross-industry workflows.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sheet">
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="lockup">
+          <img class="emblem" src="../logo.svg" width="48" height="48" alt="DayLabs Software">
+          <div class="wordmark-group">
+            <span class="wordmark">DayLabs Software</span>
+            <span class="wordmark-sub">Personal Lab of Daynin · 7-Role Handoff Simulator</span>
+          </div>
+        </div>
+        <div class="masthead-tools">
+          <div class="scale-control" role="group" aria-label="Text size">
+            <span class="scale-label">Text size</span>
+            <button class="scale-btn is-active" type="button" data-scale="100" aria-pressed="true">Normal</button>
+            <button class="scale-btn" type="button" data-scale="112.5" aria-pressed="false">Large</button>
+            <button class="scale-btn" type="button" data-scale="125" aria-pressed="false">XL</button>
+          </div>
+          <nav class="masthead-nav" aria-label="Primary links">
+            <button class="nav-link" id="theme-toggle-btn" type="button" aria-pressed="false">Dark</button>
+            <a class="nav-link" href="../">← A3 Brief</a>
+            <a class="nav-link" href="https://github.com/Dayn1n" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="nav-link" href="../../README.md" data-repo-href="../../README.md">Repo</a>
+            <a class="nav-link nav-link-ink masthead-contact" href="mailto:hi@daylabs.software?subject=Operations%20%2F%20Internal%20Tooling">hi@daylabs.software</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-kicker">7 OPERATIONAL HANDOFFS · TELECOM &amp; CROSS-INDUSTRY MIRRORS</div>
+        <h1 id="hero-title" class="hero-title">Seven places silos break every week, and what internal tooling catches in 1 second.</h1>
+        <p class="hero-lead">
+          Built by Daynin from 8 years in telecom operations. Pick any handoff below and toggle between Telecom and another industry to inspect the before/after workday, flagged exceptions, and ready-to-approve drafts, or read the full story on the <a href="../#a3-brief" class="hero-brief-link">A3 Field Brief</a>.
+        </p>
+      </section>
+
+      <div class="workspace">
+        <aside class="role-nav" aria-label="Pick an operational handoff">
+          <div class="role-nav-heading">
+            <span>Pick a Handoff</span>
+            <span class="role-nav-count">7 WORKFLOWS</span>
+          </div>
+          <div id="role-list" class="role-list" role="tablist" aria-label="Choose an operational handoff"></div>
+        </aside>
+
+        <section id="role-stage" class="role-stage" role="tabpanel" aria-live="polite"></section>
+      </div>
+      <section class="contact-strip" aria-labelledby="contact-title">
+        <div class="contact-copy">
+          <div class="spec-kicker">OPERATIONS, SYSTEMS &amp; INTERNAL TOOLING</div>
+          <h2 id="contact-title" class="contact-title">Pair me with the person on your team who knows how the work actually runs.</h2>
+          <p class="contact-text">
+            I'm looking for mission-driven operations, systems, or internal tooling roles where I can sit close to the floor and ship clean tools that kill recurring bottlenecks.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn-ink contact-btn" href="mailto:hi@daylabs.software?subject=Operations%20%2F%20Internal%20Tooling">Email hi@daylabs.software</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p class="colophon-note">
+        <strong>DayLabs Software</strong> · Personal engineering &amp; operations lab of Daynin.
+      </p>
+      <div class="colophon-links">
+        <a href="../">Lab &amp; A3 Brief</a>
+        <a href="https://github.com/Dayn1n" target="_blank" rel="noopener noreferrer">github.com/Dayn1n</a>
+        <a href="mailto:hi@daylabs.software">hi@daylabs.software</a>
+        <a href="../../README.md" data-repo-href="../../README.md">README</a>
+        <a href="../../breakdowns/01-permitting-coordinator.md" data-repo-href="../../breakdowns/01-permitting-coordinator.md">01</a>
+        <a href="../../breakdowns/02-fiber-closeout-coordinator.md" data-repo-href="../../breakdowns/02-fiber-closeout-coordinator.md">02</a>
+        <a href="../../breakdowns/03-unit-billing-reconciliation.md" data-repo-href="../../breakdowns/03-unit-billing-reconciliation.md">03</a>
+        <a href="../../breakdowns/04-joint-use-make-ready-coordinator.md" data-repo-href="../../breakdowns/04-joint-use-make-ready-coordinator.md">04</a>
+        <a href="../../breakdowns/05-subcontractor-compliance-admin.md" data-repo-href="../../breakdowns/05-subcontractor-compliance-admin.md">05</a>
+        <a href="../../breakdowns/06-osp-estimator-gis-analyst.md" data-repo-href="../../breakdowns/06-osp-estimator-gis-analyst.md">06</a>
+        <a href="../../breakdowns/07-material-yard-logistics-coordinator.md" data-repo-href="../../breakdowns/07-material-yard-logistics-coordinator.md">07</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

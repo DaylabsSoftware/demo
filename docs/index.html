@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-scale="100" data-sources="off">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DayLabs Software | Personal Lab of Daynin: Operations &amp; Internal Tooling</title>
+  <meta name="description" content="DayLabs Software, the personal engineering and operations lab of Daynin. Eight years in telecom operations, building internal tools that catch handoff errors at the source and cut silo waste.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="a3-page">
+    <!-- PERSONAL LAB MASTHEAD (TEXT-ONLY, ZERO AGENCY MASK) -->
+    <header class="a3-header">
+      <div class="a3-header-top">
+        <div class="brand-lockup">
+          <img class="brand-emblem" src="logo.svg" width="38" height="38" alt="DayLabs Software">
+          <div class="brand-copy">
+            <div class="brand-kicker">DAYLABS SOFTWARE · PERSONAL LAB OF DAYNIN</div>
+            <h1 class="brand-title">Internal tooling built from the operations floor.</h1>
+          </div>
+        </div>
+        <div class="header-tools">
+          <div class="scale-group" role="group" aria-label="Text size">
+            <button class="scale-btn is-active" type="button" data-scale="100" aria-pressed="true">Normal</button>
+            <button class="scale-btn" type="button" data-scale="112.5" aria-pressed="false">Large</button>
+            <button class="scale-btn" type="button" data-scale="125" aria-pressed="false">XL</button>
+          </div>
+          <button class="tool-btn" id="theme-toggle-btn" type="button" aria-pressed="false">Dark</button>
+          <button class="tool-btn" id="print-a3-btn" type="button">Print Sheet</button>
+        </div>
+      </div>
+
+      <div class="lab-intro-bar">
+        <p class="lab-bio">
+          I'm <strong>Daynin</strong>. Eight years in telecom operations from project coordinator to associate PM, later stepping into an operations manager role at a small company. I build focused internal tools that catch handoff errors at the source and cut copy-paste waste across legacy systems.
+        </p>
+        <nav class="lab-links" aria-label="Direct contact and code">
+          <a class="tool-btn tool-btn-ink" href="mailto:hi@daylabs.software?subject=Operations%20%2F%20Internal%20Tooling">hi@daylabs.software</a>
+          <a class="tool-btn" href="https://github.com/Dayn1n" target="_blank" rel="noopener noreferrer">GitHub (@Dayn1n)</a>
+          <a class="tool-btn" href="../README.md" data-repo-href="../README.md">Demo Repo</a>
+          <a class="tool-btn" href="demos/">7-Role Simulator &rarr;</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ABOVE THE FOLD: SHIPPED SOFTWARE PROOF STRIP -->
+    <section class="proof-strip" id="shipped-proof" aria-labelledby="proof-title">
+      <div class="brick-head">
+        <div class="brick-head-left">
+          <span class="brick-num">WORK</span>
+          <h2 class="brick-title" id="proof-title">Shipped Software &amp; Interactive Proofs</h2>
+        </div>
+        <span class="brick-side-tag">Touch the Work First</span>
+      </div>
+      <div class="proof-bar-body">
+        <div class="proof-bar-copy">
+          <div class="proof-kicker">OPERATIONS TOOLING · SEPARATE INTERACTIVE PAGE</div>
+          <h3 class="proof-name">7-Role Operational Handoff Simulator</h3>
+          <p class="proof-desc">
+            Walk through before/after workdays, instant rule catches, and ready-to-approve drafts across 7 real bottlenecks (Permitting, Closeout, Billing, Joint Use, Compliance, Pre-Bid, Yard Kitting) with cross-industry mirrors.
+          </p>
+        </div>
+        <div class="proof-actions">
+          <a class="tool-btn tool-btn-ink" href="demos/">Open 7-Role Simulator &rarr;</a>
+          <a class="tool-btn" href="../README.md" data-repo-href="../README.md">7 Written Breakdowns (.md)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- A3 FIELD BRIEF SECTION HEADER -->
+    <div class="a3-section-divider" id="a3-brief">
+      <div class="a3-divider-left">
+        <span class="brick-num">A3</span>
+        <span class="a3-divider-title">Why I Build This Way: First-Hand Floor Reality to Internal Tooling</span>
+      </div>
+      <div class="a3-divider-right">
+        <span class="a3-divider-meta">Sections 01–04 Reality · 05–07 Countermeasures</span>
+        <button class="sources-toggle-btn" id="sources-toggle-btn" type="button" aria-pressed="false" title="Toggle inline primary-source citations">Sources: Off</button>
+      </div>
+    </div>
+
+    <nav class="a3-jump-bar" id="mobile-side-bar" aria-label="Switch A3 sheet view">
+      <button class="a3-jump-btn is-active" type="button" data-side="all" aria-pressed="true">Full Sheet</button>
+      <button class="a3-jump-btn" type="button" data-side="left" aria-pressed="false">01–04 Reality</button>
+      <button class="a3-jump-btn" type="button" data-side="right" aria-pressed="false">05–07 Action</button>
+    </nav>
+
+    <div class="a3-grid">
+      <!-- LEFT SIDE: PROBLEM & GROUNDED REALITY -->
+      <div class="a3-col" id="a3-left">
+        <!-- 01 BACKGROUND -->
+        <section class="brick" aria-labelledby="b1-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">01</span>
+              <h2 class="brick-title" id="b1-title">Background</h2>
+            </div>
+            <span class="brick-side-tag">Context</span>
+          </div>
+          <div class="brick-body">
+            <p>
+              Even inside large, well-funded companies, massive operating efficiency is left on the table. Teams drift from real outcomes to following legacy routines<button class="cite-btn" type="button" data-source="S1" hidden>Bezos 2016</button>, and the biggest leak is <strong>underutilizing people</strong>: burning capable operators and engineers on copy-paste paperwork and repetitive checks instead of judgment and problem-solving<button class="cite-btn" type="button" data-source="S3" hidden>Ohno 1988</button><button class="cite-btn" type="button" data-source="S4" hidden>Liker 2004</button>.
+            </p>
+            <p>
+              Companies are repeating the exact same mistake with <strong>AI</strong>: bolting generic tools onto unchanged, siloed workflows and expecting leverage. It's the same trap early factories hit when they swapped a steam engine for an electric motor without changing the floor layout<button class="cite-btn" type="button" data-source="S5" hidden>David 1990</button>. Most of the drag isn't individual effort; it's the system people are placed inside<button class="cite-btn" type="button" data-source="S2" hidden>Deming 1986</button>.
+            </p>
+          </div>
+        </section>
+
+        <!-- 02 CURRENT CONDITION -->
+        <section class="brick" aria-labelledby="b2-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">02</span>
+              <h2 class="brick-title" id="b2-title">Current Condition (First-Hand Floor Reality)</h2>
+            </div>
+            <span class="brick-side-tag">Observed Facts</span>
+          </div>
+          <div class="brick-body">
+            <div class="timeline-split">
+              <div class="timeline-box">
+                <div class="timeline-label">First Stint · One Aligned Team</div>
+                <p>I first joined a telecom operator as a project coordinator while the team still worked close to the ground. The same engineers designing the build also followed up on permitting and worked directly with construction, so everyone saw the whole job end-to-end and stayed aligned to getting sites live.</p>
+              </div>
+              <div class="timeline-box">
+                <div class="timeline-label">Later Stint · Five Silos &amp; Three ERPs</div>
+                <p>After a COVID layoff, a former fiber engineer who had become a manager hired me back, and I worked up to Associate Project Manager. By then, growth and acquisitions had split the work into 5 separate departments (Construction, Permitting, RF, Project Delivery, and Engineering) running across 3 legacy ERPs, and most people could only see their own department's slice.</p>
+              </div>
+            </div>
+
+            <ul class="floor-list">
+              <li>
+                <strong>Human copy-paste machines:</strong> For purchase requisitions, a supervisor filled out a form and handed it to another person whose job was literally copying and pasting it into an ERP. It was slow and mistake-prone, when entering the data once should validate and route cleanly for approval.
+              </li>
+              <li>
+                <strong>Defending the band-aid instead of deleting the step:</strong> To put that waste on a screen and make the case for a direct ERP upload, I threw together a quick Playwright proof-of-concept automating PO entry. It wasn't meant to ship as a brittle UI script in production; it was built to prove how unnecessary the manual re-typing step was. When I demoed it, leadership's first question wasn't <em>"why are people re-typing this at all?"</em> or <em>"how do we add a direct import?"</em> It was <em>"who is going to maintain the script?"</em> They were already worried about maintaining the workaround instead of deleting the broken step<button class="cite-btn" type="button" data-source="S1" hidden>Bezos 2016</button>.
+              </li>
+              <li>
+                <strong>8–12 week lead-time blindness:</strong> RF changed a site location on long-lead gear, leaving Construction scrambling weeks later when parts and crews were already lined up.
+              </li>
+              <li>
+                <strong>Islands of dark fiber ($0 MRR):</strong> Permitting hit its own permit targets building fiber that didn't tie into any live node, generating $0 in monthly recurring revenue, which is what the company actually gets paid for.
+              </li>
+              <li>
+                <strong>Wasted engineering &amp; PM talent:</strong> Strong engineers spent hours manually comparing PDFs side by side, and project managers were buried in manual status chasing. Even the best PMs (the ones who got top results by showing up early and driving the routes themselves<button class="cite-btn" type="button" data-source="S14" hidden>Genchi Genbutsu</button>) had to carry jobs on personal effort instead of having what the strongest operators know built into standard work and tooling for everyone else.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 03 ROOT CAUSE -->
+        <section class="brick" aria-labelledby="b3-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">03</span>
+              <h2 class="brick-title" id="b3-title">Root Cause (System, Not Blame)</h2>
+            </div>
+            <span class="brick-side-tag">Why It Stays Broken</span>
+          </div>
+          <div class="brick-body">
+            <div class="no-blame-note">
+              None of this was any one person's fault. Good people trapped inside disconnected tools and separate scorecards produce broken handoffs every time<button class="cite-btn" type="button" data-source="S2" hidden>Deming 1986</button>.
+            </div>
+            <ol class="cause-list">
+              <li class="cause-item">
+                <span class="cause-idx">1.</span>
+                <div><strong>Department goals override the real goal.</strong> Silos hit local numbers (permits pulled, forms re-typed) even when it creates dark-fiber islands and $0 revenue<button class="cite-btn" type="button" data-source="S6" hidden>Goldratt 1984</button>.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">2.</span>
+                <div><strong>Self-protection replaces alignment.</strong> When people only see their slice and catch blame for upstream messes, they protect their lane instead of surfacing problems early<button class="cite-btn" type="button" data-source="S7" hidden>Deming Pt 8</button>.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">3.</span>
+                <div><strong>Leadership can't see floor-level detail.</strong> Rolled-up reports across 3 mismatched ERPs hide where handoffs actually fail, leading to wrong calls from the top<button class="cite-btn" type="button" data-source="S1" hidden>Bezos 2016</button><button class="cite-btn" type="button" data-source="S14" hidden>Genchi Genbutsu</button>.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">4.</span>
+                <div><strong>Software teams sit in their own silo too.</strong> Internal developers rarely get to walk the floor workflow, so internal tools end up mirroring the broken org chart<button class="cite-btn" type="button" data-source="S8" hidden>Conway 1968</button>.</div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 04 TARGET CONDITION -->
+        <section class="brick" aria-labelledby="b4-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">04</span>
+              <h2 class="brick-title" id="b4-title">Target Condition (The Goal)</h2>
+            </div>
+            <span class="brick-side-tag">Mechanisms &gt; Intentions</span>
+          </div>
+          <div class="brick-body">
+            <p>
+              Telling teams to "communicate better" fails under real workload. Good intentions fade under pressure; lightweight mechanisms hold<button class="cite-btn" type="button" data-source="S10" hidden>Bezos Mechanisms</button>.
+            </p>
+            <ol class="cause-list">
+              <li class="cause-item">
+                <span class="cause-idx">A.</span>
+                <div><strong>Automate the rote work to expose real bottlenecks.</strong> Cutting copy-paste frees skilled people to walk actual routes<button class="cite-btn" type="button" data-source="S14" hidden>Genchi Genbutsu</button> and clear the constraints holding up revenue.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">B.</span>
+                <div><strong>Codify your best people's judgment to raise the floor.</strong> Turn what your strongest engineers and PMs check by instinct into clear, mistake-proof tools so newer hires perform reliably on day one<button class="cite-btn" type="button" data-source="S13" hidden>Bell System Practices</button><button class="cite-btn" type="button" data-source="S15" hidden>TWI 1940–45</button><button class="cite-btn" type="button" data-source="S9" hidden>Shingo 1986</button>.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">C.</span>
+                <div><strong>Close the wall between the floor and software.</strong> People who actually know the workflow can now build and ship exact internal tools right around it instead of waiting quarters for a generic ticket.</div>
+              </li>
+              <li class="cause-item">
+                <span class="cause-idx">D.</span>
+                <div><strong>Design both sides of the counter to win.</strong> When review desks and cities specify what they look for once and flag missing items automatically at intake, reviewers aren't buried in routine kickbacks while clean work moves faster<button class="cite-btn" type="button" data-source="S16" hidden>Munger / Jacobi</button>.</div>
+              </li>
+            </ol>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT SIDE: COUNTERMEASURES, PATTERNS & FOLLOW-UP -->
+      <div class="a3-col" id="a3-right">
+        <!-- 05 COUNTERMEASURES -->
+        <section class="brick" aria-labelledby="b5-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">05</span>
+              <h2 class="brick-title" id="b5-title">Countermeasures (What Floor Tooling Catches Instantly)</h2>
+            </div>
+            <span class="brick-side-tag">Action</span>
+          </div>
+          <div class="brick-body">
+            <p>
+              Focused internal tools sit right across the files, exports, and systems a team already uses, catching errors at the source before they turn into field rework<button class="cite-btn" type="button" data-source="S9" hidden>Shingo 1986</button><button class="cite-btn" type="button" data-source="S12" hidden>Shewhart 1931</button>:
+            </p>
+            <table class="cm-table">
+              <thead>
+                <tr>
+                  <th>What Broke on the Floor (02)</th>
+                  <th>What Internal Tooling Does Instantly</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Copy-paste PRs:</strong> supervisor form re-typed into ERP by another person</td>
+                  <td><strong>One-entry intake &amp; routing:</strong> Enter once; spend caps, vendor rules, and required fields validate automatically and route straight to approval.</td>
+                </tr>
+                <tr>
+                  <td><strong>8–12 wk RF site move:</strong> Construction scrambles weeks later</td>
+                  <td><strong>Instant spec &amp; procurement delta check:</strong> Flags pole/location drift, long-lead SKU deltas, and yard shortages the moment a revision lands.</td>
+                </tr>
+                <tr>
+                  <td><strong>Islands of dark fiber:</strong> permits pulled with no live node ($0 MRR)</td>
+                  <td><strong>Pre-flight route, rule &amp; tie-in check:</strong> Verifies corridor readiness, moratoriums, agency rules, utility handoffs, and statutory clocks before digging.</td>
+                </tr>
+                <tr>
+                  <td><strong>Engineers comparing PDFs</strong> + <strong>best know-how trapped in a few heads</strong></td>
+                  <td><strong>Instant submittal, closeout, and billing checks:</strong> Validates drawings, BOMs, closeout proof, and unit rates against codified standards with exact rule citations.</td>
+                </tr>
+                <tr>
+                  <td><strong>3 stitched-together ERPs</strong> + siloed IT</td>
+                  <td><strong>One plain-English shared brief:</strong> Puts real status and red flags on one verifiable page field, office, and leadership can read in 10 seconds.</td>
+                </tr>
+                <tr>
+                  <td><strong>Review desks buried in manual flags:</strong> backlogs stall even clean builds for months</td>
+                  <td><strong>Shared intake check:</strong> Review desks specify what they look for once and flag missing items automatically at intake, freeing staff while clean builds move faster<button class="cite-btn" type="button" data-source="S16" hidden>Munger / Jacobi</button>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 06 PATTERNS ACROSS INDUSTRIES -->
+        <section class="brick" aria-labelledby="b6-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">06</span>
+              <h2 class="brick-title" id="b6-title">Patterns Across Industries</h2>
+            </div>
+            <span class="brick-side-tag">Same System Failures</span>
+          </div>
+          <div class="brick-body">
+            <p>
+              Telecom is just where I saw this first-hand. Click any failure pattern below to see the exact same handoff break across other operations<button class="cite-btn" type="button" data-source="S11" hidden>Hofstadter 2013</button>:
+            </p>
+            <div class="pill-bar" id="essence-bar" role="tablist" aria-label="Failure patterns across industries"></div>
+            <div id="essence-stage" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- 07 FOLLOW-UP -->
+        <section class="brick" aria-labelledby="b7-title">
+          <div class="brick-head">
+            <div class="brick-head-left">
+              <span class="brick-num">07</span>
+              <h2 class="brick-title" id="b7-title">Follow-Up (Let's Talk)</h2>
+            </div>
+            <span class="brick-side-tag">Grounded Posture</span>
+          </div>
+          <div class="brick-body">
+            <blockquote class="founder-quote">
+              I don't pretend to know the exact best way to run every internal process. I don't know what I don't know about the details of your operation. <strong>Pair me with the person on your team who <em>does</em> know how the work actually runs</strong>, and together we can turn their judgment into repeatable standard work and reliable internal tools that raise the floor for everyone else.
+            </blockquote>
+            <p>
+              I'm looking to join a mission-driven team in <strong>operations, systems, or internal tooling</strong>: somewhere I can stay close to the work, find where handoffs break, and ship clean tools that clear the bottleneck. If this way of working fits a problem your team is tackling, reach out or browse the code.
+            </p>
+            <div class="cta-row">
+              <a class="tool-btn tool-btn-ink" href="mailto:hi@daylabs.software?subject=Operations%20%2F%20Internal%20Tooling">Email hi@daylabs.software</a>
+              <a class="tool-btn" href="https://github.com/Dayn1n" target="_blank" rel="noopener noreferrer">GitHub (@Dayn1n)</a>
+              <a class="tool-btn" href="demos/">Open 7-Role Simulator &rarr;</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- OTHER PERSONAL LAB BUILDS (AT BOTTOM, ABOVE INFLUENCES) -->
+    <section class="lab-projects-sheet" id="personal-builds" aria-labelledby="lab-projects-title">
+      <div class="brick-head">
+        <div class="brick-head-left">
+          <span class="brick-num">LAB</span>
+          <h2 class="brick-title" id="lab-projects-title">Other Personal Lab Builds</h2>
+        </div>
+        <span class="brick-side-tag">github.com/Dayn1n</span>
+      </div>
+      <div class="lab-projects-grid">
+        <article class="lab-proj-card">
+          <div class="lab-proj-head">
+            <h3 class="lab-proj-name">DayCade</h3>
+            <span class="lab-proj-tag">RL / WASM</span>
+          </div>
+          <p class="lab-proj-desc">Deterministic neural arcade AI &amp; JS/Python parity</p>
+          <div class="lab-proj-links">
+            <a class="mini-btn" href="https://dayn1n.github.io/daycade-public/" target="_blank" rel="noopener noreferrer">Demo &rarr;</a>
+            <a class="mini-btn" href="https://github.com/Dayn1n/daycade-public" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+        <article class="lab-proj-card">
+          <div class="lab-proj-head">
+            <h3 class="lab-proj-name">DayDayRevolution</h3>
+            <span class="lab-proj-tag">Canvas / Audio</span>
+          </div>
+          <p class="lab-proj-desc">Zero-build 4-key rhythm engine (42 themes)</p>
+          <div class="lab-proj-links">
+            <a class="mini-btn" href="https://dayn1n.github.io/DayDayRevolution/" target="_blank" rel="noopener noreferrer">Play &rarr;</a>
+            <a class="mini-btn" href="https://github.com/Dayn1n/DayDayRevolution" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+        <article class="lab-proj-card">
+          <div class="lab-proj-head">
+            <h3 class="lab-proj-name">DayAmp</h3>
+            <span class="lab-proj-tag">Desktop / WebGL</span>
+          </div>
+          <p class="lab-proj-desc">Desktop audio player &amp; WebGL visualizer</p>
+          <div class="lab-proj-links">
+            <a class="mini-btn" href="https://github.com/Dayn1n/dayamp-public" target="_blank" rel="noopener noreferrer">GitHub &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- COLLAPSED OPTIONAL INFLUENCES & MENTAL MODELS -->
+    <details class="influences-drawer" id="influences-drawer">
+      <summary class="influences-summary">
+        <span class="brick-head-left">
+          <span class="brick-num">REF</span>
+          <span class="brick-title">Influences &amp; Mental Models (16 Reading Notes)</span>
+        </span>
+        <span class="influences-toggle-hint">Optional · Expand</span>
+      </summary>
+      <div class="influences-body">
+        <p class="influences-intro">
+          The operational principles above come from floor experience first, backed up by decades of industrial engineering and systems literature. Click any note below to read the exact quote. Use "Sources: On" at the top of the A3 sheet to show inline citations beside the claims above.
+        </p>
+        <div class="sources-active" id="source-active" aria-live="polite"></div>
+        <div class="sources-grid" id="sources-grid"></div>
+      </div>
+    </details>
+
+    <footer class="a3-footer">
+      <span>DayLabs Software · Personal engineering &amp; operations lab of Daynin</span>
+      <span>
+        <a href="demos/">7-Role Simulator</a> ·
+        <a href="https://github.com/Dayn1n" target="_blank" rel="noopener noreferrer">github.com/Dayn1n</a> ·
+        <a href="../README.md" data-repo-href="../README.md">Repo README</a> ·
+        <a href="mailto:hi@daylabs.software">hi@daylabs.software</a>
+      </span>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
